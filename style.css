@@ -1,0 +1,155 @@
+/* FUENTE GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FONDO ESTÉTICO */
+body {
+    background: linear-gradient(135deg, #bad6f1, #f3dfdf);
+    padding: 40px 20px;
+    color: #1a1a1a;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #2d3e50;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #556;
+    margin-top: 5px;
+}
+
+/* GRID DE PRODUCTOS */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 25px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* CARD */
+.card {
+    background: #ffffffee;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #e3e8f0;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.14);
+}
+
+/* IMAGEN */
+.card-image {
+    position: relative;
+}
+
+.card-image img {
+    width: 100%;
+    display: block;
+}
+
+/* BADGES */
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #f01505;
+    padding: 6px 12px;
+    color: #fff;
+    font-size: .75rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.badge-sale {
+    background: #e36872;
+}
+
+/* CONTENIDO */
+.card-content {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #2a3240;
+}
+
+.card-price {
+    margin-bottom: 10px;
+}
+
+.price-current {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1f75fe;
+}
+
+.price-old {
+    margin-left: 8px;
+    font-size: .9rem;
+    color: #888;
+    text-decoration: line-through;
+}
+
+.card-description {
+    font-size: .95rem;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+/* FOOTER DE BOTONES */
+.card-footer {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all .2s ease;
+}
+
+/* BOTÓN PRINCIPAL */
+.btn-primary {
+    background: #3015e2;
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #3015e2;
+}
+
+/* BOTÓN OUTLINE */
+.btn-outline {
+    background: transparent;
+    border: 2px solid #1f75fe;
+    color: #1f75fe;
+}
+
+.btn-outline:hover {
+    background: #1f75fe;
+    color: white;
+}
